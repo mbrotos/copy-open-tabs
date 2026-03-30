@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Copy Open Tab URLs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 12px;
+      width: 360px;
+    }
+    h1 {
+      font-size: 16px;
+      margin: 0 0 10px;
+    }
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    button {
+      padding: 8px 10px;
+      cursor: pointer;
+    }
+    #status {
+      font-size: 12px;
+      margin-bottom: 8px;
+      min-height: 16px;
+    }
+    textarea {
+      width: 100%;
+      height: 260px;
+      box-sizing: border-box;
+      font-family: monospace;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Open Tab URLs</h1>
+  <div class="actions">
+    <button id="refresh">Refresh</button>
+    <button id="copy">Copy all</button>
+  </div>
+  <div id="status"></div>
+  <textarea id="output" readonly></textarea>
+  <script src="popup.js"></script>
+</body>
+</html>
