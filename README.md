@@ -20,7 +20,7 @@ Get the extension files in any of these ways:
 - Clone the repo
 - Download the repo as a ZIP from GitHub
 - Download a release manually
-- Download the [latest release](LATEST_RELEASE_LINK_PLACEHOLDER)
+- Download the [latest release](https://github.com/mbrotos/copy-open-tabs/archive/refs/tags/latest.zip)
 
 Then load it in Chrome:
 
